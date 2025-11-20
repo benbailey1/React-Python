@@ -1,0 +1,21 @@
+# Core Framework
+fastapi==0.121.0
+uvicorn==0.38.0
+python-multipart==0.0.20
+
+# CORS
+python-dotenv==1.2.1
+
+# Langchain & LLM 
+langchain==1.0.5
+langchain-openai==1.0.2
+langchain-community==0.4.1
+
+# Doc processing
+PyPDF2==3.0.1
+
+# Vector Store (TBD if I'll have time to get to this)
+# chromadb==1.3.4
+
+# Utils
+python-dateutil==2.9.0

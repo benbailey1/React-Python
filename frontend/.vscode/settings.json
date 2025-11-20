@@ -1,0 +1,34 @@
+{
+  // Use the project's TypeScript version
+  "typescript.tsdk": "node_modules/typescript/lib",
+
+  // Prefer ESLint to fix issues on save
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  // Don't double-format if you also use Prettier or ESLint
+  "editor.formatOnSave": false,
+
+  // Make sure ESLint runs on TS/TSX/JS/JSX
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+
+  // Vite projects often generate fast-reload artifacts; keep search clean
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/dist/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+
+  // Nice TypeScript preferences
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "typescript.updateImportsOnFileMove.enabled": "always"
+}
